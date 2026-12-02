@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:55:00.327Z",
+  "updatedAt": "2026-12-02T18:16:39.075Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -148,7 +148,9 @@
     "6269f62d280ca3a8b39be154",
     "020043e95cd6f7284a772b44",
     "7290574a1969d685a27be10e",
-    "172b737836c36486d552407e"
+    "172b737836c36486d552407e",
+    "277e286fd2b9e56339a08520",
+    "3ead070b7c899e78de24d654"
   ],
   "candidateCache": [
     {
@@ -3604,6 +3606,49 @@
         "苗栗火車頭園區"
       ],
       "id": "172b737836c36486d552407e"
+    },
+    {
+      "sourceItemId": "CBMiekFVX3lxTE9wa09YeEs3b2NsMzBEQXdpSFhtOXJLRUlPMzZSNFZzZ2RVbmJMclZ4SUhfaDd3UkZBQ0dNajN0aE1lU2YwVlktOHBPcjR0TkNMRkt5WW5WVGVQMGdGNkduRzJIT1oxanRnN1pnOUE0VWtyQXpOSkFfSmxB",
+      "title": "苗栗火車頭園區 - 客庄小旅行",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wa09YeEs3b2NsMzBEQXdpSFhtOXJLRUlPMzZSNFZzZ2RVbmJMclZ4SUhfaDd3UkZBQ0dNajN0aE1lU2YwVlktOHBPcjR0TkNMRkt5WW5WVGVQMGdGNkduRzJIT1oxanRnN1pnOUE0VWtyQXpOSkFfSmxB?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 17:43:55 GMT",
+      "summary": "苗栗火車頭園區 &nbsp;&nbsp; 客庄小旅行",
+      "publisher": "客庄小旅行",
+      "query": "(苗栗 鐵路一村 OR 苗栗 火車頭園區) site:hakka.gov.tw",
+      "sourceGroup": "客家委員會",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區"
+      ],
+      "id": "277e286fd2b9e56339a08520"
+    },
+    {
+      "sourceItemId": "CBMikgFBVV95cUxQVlhIYmIycmtMZFdFaXlsVUM3aVdXSzZNMUxja09DbUhRd0NfQUx2dzUxOU5vTTNxS3ppNzJOd0FFNWVHcFNpcGtaSTA4a181RGRkLUhwd0ZMRGFVbHhfc0hGZkE5S0RFUUk0WVZiV2dpd09yNEFqeTJidUZtZGtvVUkyTmNnMGhWcm4wdEpfcDBsQQ",
+      "title": "【客華雙語】火車迷、貓奴注意！假日必訪新景點 客委會投近11億「苗栗火車頭園區」盛大開幕 - 客庄小旅行",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlhIYmIycmtMZFdFaXlsVUM3aVdXSzZNMUxja09DbUhRd0NfQUx2dzUxOU5vTTNxS3ppNzJOd0FFNWVHcFNpcGtaSTA4a181RGRkLUhwd0ZMRGFVbHhfc0hGZkE5S0RFUUk0WVZiV2dpd09yNEFqeTJidUZtZGtvVUkyTmNnMGhWcm4wdEpfcDBsQQ?oc=5",
+      "publishedAt": "Fri, 25 Apr 2025 07:00:00 GMT",
+      "summary": "【客華雙語】火車迷、貓奴注意！假日必訪新景點 客委會投近11億「苗栗火車頭園區」盛大開幕 &nbsp;&nbsp; 客庄小旅行",
+      "publisher": "客庄小旅行",
+      "query": "(苗栗 鐵路一村 OR 苗栗 火車頭園區) site:hakka.gov.tw",
+      "sourceGroup": "客家委員會",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區",
+        "開幕"
+      ],
+      "id": "3ead070b7c899e78de24d654"
     }
   ]
 }
