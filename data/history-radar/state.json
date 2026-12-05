@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:33:57.928Z",
+  "updatedAt": "2026-12-05T04:26:14.408Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -150,7 +150,9 @@
     "7290574a1969d685a27be10e",
     "172b737836c36486d552407e",
     "277e286fd2b9e56339a08520",
-    "3ead070b7c899e78de24d654"
+    "3ead070b7c899e78de24d654",
+    "5320c8f5c33d8f0f73f89fb1",
+    "306ff87833d2a868d354739f"
   ],
   "candidateCache": [
     {
@@ -3649,6 +3651,27 @@
         "開幕"
       ],
       "id": "3ead070b7c899e78de24d654"
+    },
+    {
+      "sourceItemId": "CBMiY0FVX3lxTE1JZEdSRG5welcyQzhheWllRy0xNDlNVHZNM3VwMFVjbWZtNEdZVWlweUtudVR0U2Rhd0tic3NYN1Z1YUpmWDJlR2I2eHB2VlZBY1BfQ0R5elZPZ3hrTDRCRnhCRQ",
+      "title": "苗栗火車頭園區 - Blogger.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JZEdSRG5welcyQzhheWllRy0xNDlNVHZNM3VwMFVjbWZtNEdZVWlweUtudVR0U2Rhd0tic3NYN1Z1YUpmWDJlR2I2eHB2VlZBY1BfQ0R5elZPZ3hrTDRCRnhCRQ?oc=5",
+      "publishedAt": "Fri, 25 Apr 2025 07:00:00 GMT",
+      "summary": "苗栗火車頭園區 &nbsp;&nbsp; Blogger.com",
+      "publisher": "Blogger.com",
+      "query": "(苗栗 火車頭園區 OR 苗栗 鐵路一村 OR 苗栗 鐵道) (site:pixnet.net OR site:blogspot.com)",
+      "sourceGroup": "地方部落格",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區"
+      ],
+      "id": "306ff87833d2a868d354739f"
     }
   ]
 }

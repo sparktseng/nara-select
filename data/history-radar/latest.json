@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "run": {
-    "startedAt": "2026-12-04T11:33:51.075Z",
-    "finishedAt": "2026-12-04T11:33:57.928Z",
+    "startedAt": "2026-12-05T04:26:05.527Z",
+    "finishedAt": "2026-12-05T04:26:14.408Z",
     "timezone": "Asia/Taipei",
     "status": "部分失敗",
-    "discovered": 93,
-    "newCandidates": 0,
-    "availableCandidates": 146
+    "discovered": 100,
+    "newCandidates": 2,
+    "availableCandidates": 147
   },
   "candidates": [
     {
@@ -3506,12 +3506,33 @@
         "開幕"
       ],
       "id": "3ead070b7c899e78de24d654"
+    },
+    {
+      "sourceItemId": "CBMiY0FVX3lxTE1JZEdSRG5welcyQzhheWllRy0xNDlNVHZNM3VwMFVjbWZtNEdZVWlweUtudVR0U2Rhd0tic3NYN1Z1YUpmWDJlR2I2eHB2VlZBY1BfQ0R5elZPZ3hrTDRCRnhCRQ",
+      "title": "苗栗火車頭園區 - Blogger.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JZEdSRG5welcyQzhheWllRy0xNDlNVHZNM3VwMFVjbWZtNEdZVWlweUtudVR0U2Rhd0tic3NYN1Z1YUpmWDJlR2I2eHB2VlZBY1BfQ0R5elZPZ3hrTDRCRnhCRQ?oc=5",
+      "publishedAt": "Fri, 25 Apr 2025 07:00:00 GMT",
+      "summary": "苗栗火車頭園區 &nbsp;&nbsp; Blogger.com",
+      "publisher": "Blogger.com",
+      "query": "(苗栗 火車頭園區 OR 苗栗 鐵路一村 OR 苗栗 鐵道) (site:pixnet.net OR site:blogspot.com)",
+      "sourceGroup": "地方部落格",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區"
+      ],
+      "id": "306ff87833d2a868d354739f"
     }
   ],
   "linkChecks": [
     {
       "url": "https://memory.culture.tw/",
-      "checkedAt": "2026-12-04T11:33:52.606Z",
+      "checkedAt": "2026-12-05T04:26:06.248Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "無法取得",
@@ -3524,7 +3545,7 @@
     },
     {
       "url": "https://www.ncl.edu.tw/",
-      "checkedAt": "2026-12-04T11:33:53.091Z",
+      "checkedAt": "2026-12-05T04:26:08.615Z",
       "ok": false,
       "httpStatus": 403,
       "robotsStatus": "未提供(302)",
@@ -3537,7 +3558,7 @@
     },
     {
       "url": "https://data.gov.tw/",
-      "checkedAt": "2026-12-04T11:33:53.789Z",
+      "checkedAt": "2026-12-05T04:26:08.728Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3546,7 +3567,7 @@
     },
     {
       "url": "https://www.railway.gov.tw/",
-      "checkedAt": "2026-12-04T11:33:53.307Z",
+      "checkedAt": "2026-12-05T04:26:07.666Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3555,7 +3576,7 @@
     },
     {
       "url": "https://www.hakka.gov.tw/",
-      "checkedAt": "2026-12-04T11:33:54.722Z",
+      "checkedAt": "2026-12-05T04:26:07.474Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "允許",
@@ -3564,7 +3585,7 @@
     },
     {
       "url": "https://www.miaoli.gov.tw/",
-      "checkedAt": "2026-12-04T11:33:55.271Z",
+      "checkedAt": "2026-12-05T04:26:09.282Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3573,7 +3594,7 @@
     },
     {
       "url": "https://www.facebook.com/miaolirailwaymuseum/",
-      "checkedAt": "2026-12-04T11:33:53.423Z",
+      "checkedAt": "2026-12-05T04:26:07.683Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
@@ -3582,7 +3603,7 @@
     },
     {
       "url": "https://www.instagram.com/miaoli_railway_museum/",
-      "checkedAt": "2026-12-04T11:33:53.556Z",
+      "checkedAt": "2026-12-05T04:26:07.871Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
