@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "run": {
-    "startedAt": "2026-12-08T08:16:53.055Z",
-    "finishedAt": "2026-12-08T08:17:00.388Z",
+    "startedAt": "2026-12-09T07:43:13.857Z",
+    "finishedAt": "2026-12-09T07:43:20.804Z",
     "timezone": "Asia/Taipei",
     "status": "部分失敗",
     "discovered": 96,
-    "newCandidates": 0,
-    "availableCandidates": 147
+    "newCandidates": 1,
+    "availableCandidates": 148
   },
   "candidates": [
     {
@@ -3527,12 +3527,35 @@
         "苗栗火車頭園區"
       ],
       "id": "306ff87833d2a868d354739f"
+    },
+    {
+      "sourceItemId": "CBMiVkFVX3lxTE9mS3RnUUp3d1p6UHFpeEUxMk5feVJqRmZTMTNfRndFLUt4YklrOHp5ZFlHUXJRRXc4MDJMRXBZaDNsSE4wNWVxdXNKZmcyZHVrcFY0VmVB",
+      "title": "全台唯一 苗栗火車頭園區盛大開幕 斥資逾10億 打造鐵道文化新地標並有趙令級大師攝影展 - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mS3RnUUp3d1p6UHFpeEUxMk5feVJqRmZTMTNfRndFLUt4YklrOHp5ZFlHUXJRRXc4MDJMRXBZaDNsSE4wNWVxdXNKZmcyZHVrcFY0VmVB?oc=5",
+      "publishedAt": "Mon, 28 Apr 2025 23:32:08 GMT",
+      "summary": "全台唯一 苗栗火車頭園區盛大開幕 斥資逾10億 打造鐵道文化新地標並有趙令級大師攝影展 &nbsp;&nbsp; YouTube",
+      "publisher": "YouTube",
+      "query": "(苗栗 火車頭園區 OR 苗栗 鐵路一村 OR 苗栗 鐵道) site:youtube.com",
+      "sourceGroup": "影音平台",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區",
+        "鐵道文化",
+        "開幕"
+      ],
+      "id": "1f1adeec680362512d1ad7a8"
     }
   ],
   "linkChecks": [
     {
       "url": "https://memory.culture.tw/",
-      "checkedAt": "2026-12-08T08:16:54.559Z",
+      "checkedAt": "2026-12-09T07:43:15.322Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "無法取得",
@@ -3545,7 +3568,7 @@
     },
     {
       "url": "https://www.ncl.edu.tw/",
-      "checkedAt": "2026-12-08T08:16:58.899Z",
+      "checkedAt": "2026-12-09T07:43:17.316Z",
       "ok": false,
       "httpStatus": 403,
       "robotsStatus": "未提供(302)",
@@ -3558,7 +3581,7 @@
     },
     {
       "url": "https://data.gov.tw/",
-      "checkedAt": "2026-12-08T08:16:57.173Z",
+      "checkedAt": "2026-12-09T07:43:18.278Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3567,7 +3590,7 @@
     },
     {
       "url": "https://www.railway.gov.tw/",
-      "checkedAt": "2026-12-08T08:16:56.121Z",
+      "checkedAt": "2026-12-09T07:43:15.978Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3576,7 +3599,7 @@
     },
     {
       "url": "https://www.hakka.gov.tw/",
-      "checkedAt": "2026-12-08T08:16:56.886Z",
+      "checkedAt": "2026-12-09T07:43:17.974Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "允許",
@@ -3585,7 +3608,7 @@
     },
     {
       "url": "https://www.miaoli.gov.tw/",
-      "checkedAt": "2026-12-08T08:16:57.544Z",
+      "checkedAt": "2026-12-09T07:43:17.660Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3594,7 +3617,7 @@
     },
     {
       "url": "https://www.facebook.com/miaolirailwaymuseum/",
-      "checkedAt": "2026-12-08T08:16:57.017Z",
+      "checkedAt": "2026-12-09T07:43:17.538Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
@@ -3603,7 +3626,7 @@
     },
     {
       "url": "https://www.instagram.com/miaoli_railway_museum/",
-      "checkedAt": "2026-12-08T08:16:57.263Z",
+      "checkedAt": "2026-12-09T07:43:17.848Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
