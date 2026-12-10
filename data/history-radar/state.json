@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:43:20.804Z",
+  "updatedAt": "2026-12-10T11:20:04.917Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -154,7 +154,8 @@
     "5320c8f5c33d8f0f73f89fb1",
     "306ff87833d2a868d354739f",
     "92c49f48091c9eb15d43b795",
-    "1f1adeec680362512d1ad7a8"
+    "1f1adeec680362512d1ad7a8",
+    "d85bbb5a3512aa89e6a499a6"
   ],
   "candidateCache": [
     {
@@ -3697,6 +3698,28 @@
         "開幕"
       ],
       "id": "1f1adeec680362512d1ad7a8"
+    },
+    {
+      "sourceItemId": "CBMia0FVX3lxTE1ZRGFuZE9oME5JN3pKajl6SnVrYjhheDBVT0pyWkRnQ3NfMUx1Z3VOSm13VVBQMmlVdVhpalhsWl9mUks0a0x5eVVCc2xMdS1wVENkX2dGeHpjTmNoYTBRUzNfbGtYUG5yWFZZ",
+      "title": "艸田西木聖誕村市集活動，12月21日、12月28日鐵路一村陪你過節！ - 苗栗縣政府全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZRGFuZE9oME5JN3pKajl6SnVrYjhheDBVT0pyWkRnQ3NfMUx1Z3VOSm13VVBQMmlVdVhpalhsWl9mUks0a0x5eVVCc2xMdS1wVENkX2dGeHpjTmNoYTBRUzNfbGtYUG5yWFZZ?oc=5",
+      "publishedAt": "Tue, 24 Dec 2019 13:28:00 GMT",
+      "summary": "艸田西木聖誕村市集活動，12月21日、12月28日鐵路一村陪你過節！ &nbsp;&nbsp; 苗栗縣政府全球資訊網",
+      "publisher": "苗栗縣政府全球資訊網",
+      "query": "(鐵路一村 OR 火車頭園區 OR 鐵道文物) site:miaoli.gov.tw",
+      "sourceGroup": "苗栗縣政府",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "鐵路一村",
+        "活動"
+      ],
+      "id": "d85bbb5a3512aa89e6a499a6"
     }
   ]
 }
