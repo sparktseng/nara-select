@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:20:04.917Z",
+  "updatedAt": "2026-12-11T12:06:29.820Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -155,7 +155,9 @@
     "306ff87833d2a868d354739f",
     "92c49f48091c9eb15d43b795",
     "1f1adeec680362512d1ad7a8",
-    "d85bbb5a3512aa89e6a499a6"
+    "d85bbb5a3512aa89e6a499a6",
+    "0928f17f0c4245d91f95229a",
+    "993efe82870f22c7e60932b3"
   ],
   "candidateCache": [
     {
@@ -3720,6 +3722,48 @@
         "活動"
       ],
       "id": "d85bbb5a3512aa89e6a499a6"
+    },
+    {
+      "sourceItemId": "CBMiZEFVX3lxTE1vYjdZZ0JVX2pmX2RxUWxiLXZKYmJ0R2I5b2xmQjdrUUx5SFdwblRMb0lJYWdDOGFzOVFlRXgteDRJckl4enNiM3VXU2cyT0hSNDVWdkhYeHA0RGdFNHRQM2hXWnjSAWpBVV95cUxQZG0zbDUtNldGNFZGRUdhZElWOXR2LXV5MFU3RFlfb01DWXFTZzk4WDdjbjAzbkJWTnptN0dFY3YySVNEdUpzNHlhY2NxMFd5ekxISkF6OC1nSUJ3aTlqTG5nbk9QeDFBazZ3",
+      "title": "聯大文創系畢展首度移師校外 《扉》13組作品進駐苗栗火車頭園區 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vYjdZZ0JVX2pmX2RxUWxiLXZKYmJ0R2I5b2xmQjdrUUx5SFdwblRMb0lJYWdDOGFzOVFlRXgteDRJckl4enNiM3VXU2cyT0hSNDVWdkhYeHA0RGdFNHRQM2hXWnjSAWpBVV95cUxQZG0zbDUtNldGNFZGRUdhZElWOXR2LXV5MFU3RFlfb01DWXFTZzk4WDdjbjAzbkJWTnptN0dFY3YySVNEdUpzNHlhY2NxMFd5ekxISkF6OC1nSUJ3aTlqTG5nbk9QeDFBazZ3?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:50:12 GMT",
+      "summary": "聯大文創系畢展首度移師校外 《扉》13組作品進駐苗栗火車頭園區 &nbsp;&nbsp; 自由時報",
+      "publisher": "自由時報",
+      "query": "苗栗火車頭園區",
+      "sourceGroup": "Google News RSS",
+      "defaultCategory": null,
+      "lookbackDays": 14,
+      "subjects": [
+        "園區"
+      ],
+      "category": "網路聲量",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區"
+      ],
+      "id": "0928f17f0c4245d91f95229a"
+    },
+    {
+      "sourceItemId": "CBMiZEFVX3lxTE5FUEdVWFRFOS1XbVE2SFZHWEF1eEpHQ29GRWpjVTl0T1VmbnVZZTF4TW9OMFM2OFRNSFJqWVNzRWdzRG02eE4tVHNaMGx1dWxwdDRDcHRTaGxDbDBkYk1vYkV2Skw",
+      "title": "苗栗火車頭園區 - rhinohcp.blogspot.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FUEdVWFRFOS1XbVE2SFZHWEF1eEpHQ29GRWpjVTl0T1VmbnVZZTF4TW9OMFM2OFRNSFJqWVNzRWdzRG02eE4tVHNaMGx1dWxwdDRDcHRTaGxDbDBkYk1vYkV2Skw?oc=5",
+      "publishedAt": "Sat, 19 Jul 2025 07:00:00 GMT",
+      "summary": "苗栗火車頭園區 &nbsp;&nbsp; rhinohcp.blogspot.com",
+      "publisher": "rhinohcp.blogspot.com",
+      "query": "(苗栗 火車頭園區 OR 苗栗 鐵路一村 OR 苗栗 鐵道) (site:pixnet.net OR site:blogspot.com)",
+      "sourceGroup": "地方部落格",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區"
+      ],
+      "id": "993efe82870f22c7e60932b3"
     }
   ]
 }
