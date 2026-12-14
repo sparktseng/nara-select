@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:02:30.663Z",
+  "updatedAt": "2026-12-14T10:50:23.548Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -157,7 +157,8 @@
     "1f1adeec680362512d1ad7a8",
     "d85bbb5a3512aa89e6a499a6",
     "0928f17f0c4245d91f95229a",
-    "993efe82870f22c7e60932b3"
+    "993efe82870f22c7e60932b3",
+    "b9d95af8e5caa4e5969fbd00"
   ],
   "candidateCache": [
     {
@@ -3764,6 +3765,29 @@
         "苗栗火車頭園區"
       ],
       "id": "993efe82870f22c7e60932b3"
+    },
+    {
+      "sourceItemId": "CBMiVkFVX3lxTE1vNUJGQ0IxaGswNlExdXlBLTV5c3VITTZUaHV5YWNxV2ZxbV80SzRnV2MzSzNDdlBSY0hEa3dPcWliYmZtTHBZcy1VaUZrU1lfM01STjBR",
+      "title": "新開幕！苗栗火車頭園區！12輛古董級火車頭及各式鐵道文物，並以貓咪主題營造親子遊憩園區 - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vNUJGQ0IxaGswNlExdXlBLTV5c3VITTZUaHV5YWNxV2ZxbV80SzRnV2MzSzNDdlBSY0hEa3dPcWliYmZtTHBZcy1VaUZrU1lfM01STjBR?oc=5",
+      "publishedAt": "Fri, 02 May 2025 12:30:53 GMT",
+      "summary": "新開幕！苗栗火車頭園區！12輛古董級火車頭及各式鐵道文物，並以貓咪主題營造親子遊憩園區 &nbsp;&nbsp; YouTube",
+      "publisher": "YouTube",
+      "query": "(苗栗 火車頭園區 OR 苗栗 鐵路一村 OR 苗栗 鐵道) site:youtube.com",
+      "sourceGroup": "影音平台",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區",
+        "文物",
+        "開幕"
+      ],
+      "id": "b9d95af8e5caa4e5969fbd00"
     }
   ]
 }
