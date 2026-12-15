@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:50:23.548Z",
+  "updatedAt": "2026-12-15T16:51:11.910Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -158,7 +158,8 @@
     "d85bbb5a3512aa89e6a499a6",
     "0928f17f0c4245d91f95229a",
     "993efe82870f22c7e60932b3",
-    "b9d95af8e5caa4e5969fbd00"
+    "b9d95af8e5caa4e5969fbd00",
+    "e3ef25ec2f91d797b3d6682d"
   ],
   "candidateCache": [
     {
@@ -3788,6 +3789,27 @@
         "開幕"
       ],
       "id": "b9d95af8e5caa4e5969fbd00"
+    },
+    {
+      "sourceItemId": "CBMiYEFVX3lxTE1RUkY0Z0h0YndpaGRsc05Ucm42dzdJWEZ6b3Z6cVlhY1paOWhPSGpmOVJMdVRuLWtldzZ2Ymx4WDZzZ2EzcDNGUjR1Nm5ld2N6Tk5XUUtpT3pDXzFqN1BkRw",
+      "title": "苗栗 市區 餐廳 火車站＠「快樂蘇打、苗栗火車頭園區」 - 痞客邦PIXNET",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUkY0Z0h0YndpaGRsc05Ucm42dzdJWEZ6b3Z6cVlhY1paOWhPSGpmOVJMdVRuLWtldzZ2Ymx4WDZzZ2EzcDNGUjR1Nm5ld2N6Tk5XUUtpT3pDXzFqN1BkRw?oc=5",
+      "publishedAt": "Mon, 15 Dec 2025 17:46:59 GMT",
+      "summary": "苗栗 市區 餐廳 火車站＠「快樂蘇打、苗栗火車頭園區」 &nbsp;&nbsp; 痞客邦PIXNET",
+      "publisher": "痞客邦PIXNET",
+      "query": "(苗栗 火車頭園區 OR 苗栗 鐵路一村 OR 苗栗 鐵道) (site:pixnet.net OR site:blogspot.com)",
+      "sourceGroup": "地方部落格",
+      "defaultCategory": "史料線索",
+      "lookbackDays": 36500,
+      "subjects": [
+        "園區"
+      ],
+      "category": "史料線索",
+      "warnings": [],
+      "matchedKeywords": [
+        "苗栗火車頭園區"
+      ],
+      "id": "e3ef25ec2f91d797b3d6682d"
     }
   ]
 }
