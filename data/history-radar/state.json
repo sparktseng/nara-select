@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:58:50.995Z",
+  "updatedAt": "2026-12-21T02:17:23.379Z",
   "seenIds": [
     "70f9690ea1a30aecb8df4a54",
     "74ab318ef3ebc9ad80eefb8b",
@@ -159,7 +159,9 @@
     "0928f17f0c4245d91f95229a",
     "993efe82870f22c7e60932b3",
     "b9d95af8e5caa4e5969fbd00",
-    "e3ef25ec2f91d797b3d6682d"
+    "e3ef25ec2f91d797b3d6682d",
+    "6ebe784e786282676f3105c3",
+    "86193896e7c7bc2e47886367"
   ],
   "candidateCache": [
     {
@@ -3810,6 +3812,56 @@
         "苗栗火車頭園區"
       ],
       "id": "e3ef25ec2f91d797b3d6682d"
+    },
+    {
+      "sourceItemId": "commons:55137878",
+      "title": "苗栗市苗栗火車站Miaoli City, Miaoli Station - panoramio (23).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City,_Miaoli_Station_-_panoramio_(23).jpg",
+      "publishedAt": "2017-01-19T08:29:48Z",
+      "summary": "苗栗市苗栗火車站Miaoli City, Miaoli Station；作者：susan curry；授權：CC BY 3.0",
+      "publisher": "Wikimedia Commons",
+      "query": "苗栗 火車站",
+      "sourceGroup": "Wikimedia Commons",
+      "defaultCategory": "影像授權",
+      "lookbackDays": 36500,
+      "subjectHints": [
+        "園區"
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City%2C_Miaoli_Station_-_panoramio_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "artist": "susan curry",
+      "subjects": [
+        "園區"
+      ],
+      "category": "影像授權",
+      "warnings": [],
+      "matchedKeywords": [],
+      "id": "6ebe784e786282676f3105c3"
+    },
+    {
+      "sourceItemId": "commons:55137889",
+      "title": "苗栗市苗栗火車站Miaoli City, Miaoli Station - panoramio (24).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City,_Miaoli_Station_-_panoramio_(24).jpg",
+      "publishedAt": "2017-01-19T08:30:27Z",
+      "summary": "台灣中油加油站北苗直營站（站址：苗栗市為公路110號）；作者：susan curry；授權：CC BY 3.0",
+      "publisher": "Wikimedia Commons",
+      "query": "苗栗 火車站",
+      "sourceGroup": "Wikimedia Commons",
+      "defaultCategory": "影像授權",
+      "lookbackDays": 36500,
+      "subjectHints": [
+        "園區"
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City%2C_Miaoli_Station_-_panoramio_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "artist": "susan curry",
+      "subjects": [
+        "園區"
+      ],
+      "category": "影像授權",
+      "warnings": [],
+      "matchedKeywords": [],
+      "id": "86193896e7c7bc2e47886367"
     }
   ]
 }

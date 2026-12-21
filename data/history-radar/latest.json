@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "run": {
-    "startedAt": "2026-12-20T01:58:44.123Z",
-    "finishedAt": "2026-12-20T01:58:50.995Z",
+    "startedAt": "2026-12-21T02:17:16.216Z",
+    "finishedAt": "2026-12-21T02:17:23.379Z",
     "timezone": "Asia/Taipei",
     "status": "部分失敗",
-    "discovered": 58,
-    "newCandidates": 0,
-    "availableCandidates": 153
+    "discovered": 56,
+    "newCandidates": 2,
+    "availableCandidates": 155
   },
   "candidates": [
     {
@@ -3658,12 +3658,62 @@
         "苗栗火車頭園區"
       ],
       "id": "e3ef25ec2f91d797b3d6682d"
+    },
+    {
+      "sourceItemId": "commons:55137878",
+      "title": "苗栗市苗栗火車站Miaoli City, Miaoli Station - panoramio (23).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City,_Miaoli_Station_-_panoramio_(23).jpg",
+      "publishedAt": "2017-01-19T08:29:48Z",
+      "summary": "苗栗市苗栗火車站Miaoli City, Miaoli Station；作者：susan curry；授權：CC BY 3.0",
+      "publisher": "Wikimedia Commons",
+      "query": "苗栗 火車站",
+      "sourceGroup": "Wikimedia Commons",
+      "defaultCategory": "影像授權",
+      "lookbackDays": 36500,
+      "subjectHints": [
+        "園區"
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City%2C_Miaoli_Station_-_panoramio_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "artist": "susan curry",
+      "subjects": [
+        "園區"
+      ],
+      "category": "影像授權",
+      "warnings": [],
+      "matchedKeywords": [],
+      "id": "6ebe784e786282676f3105c3"
+    },
+    {
+      "sourceItemId": "commons:55137889",
+      "title": "苗栗市苗栗火車站Miaoli City, Miaoli Station - panoramio (24).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City,_Miaoli_Station_-_panoramio_(24).jpg",
+      "publishedAt": "2017-01-19T08:30:27Z",
+      "summary": "台灣中油加油站北苗直營站（站址：苗栗市為公路110號）；作者：susan curry；授權：CC BY 3.0",
+      "publisher": "Wikimedia Commons",
+      "query": "苗栗 火車站",
+      "sourceGroup": "Wikimedia Commons",
+      "defaultCategory": "影像授權",
+      "lookbackDays": 36500,
+      "subjectHints": [
+        "園區"
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%97%E6%A0%97%E7%81%AB%E8%BB%8A%E7%AB%99Miaoli_City%2C_Miaoli_Station_-_panoramio_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "artist": "susan curry",
+      "subjects": [
+        "園區"
+      ],
+      "category": "影像授權",
+      "warnings": [],
+      "matchedKeywords": [],
+      "id": "86193896e7c7bc2e47886367"
     }
   ],
   "linkChecks": [
     {
       "url": "https://memory.culture.tw/",
-      "checkedAt": "2026-12-20T01:58:45.426Z",
+      "checkedAt": "2026-12-21T02:17:19.049Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "無法取得",
@@ -3676,7 +3726,7 @@
     },
     {
       "url": "https://www.ncl.edu.tw/",
-      "checkedAt": "2026-12-20T01:58:47.337Z",
+      "checkedAt": "2026-12-21T02:17:19.429Z",
       "ok": false,
       "httpStatus": 403,
       "robotsStatus": "未提供(302)",
@@ -3689,7 +3739,7 @@
     },
     {
       "url": "https://data.gov.tw/",
-      "checkedAt": "2026-12-20T01:58:48.134Z",
+      "checkedAt": "2026-12-21T02:17:19.105Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "允許",
@@ -3698,7 +3748,7 @@
     },
     {
       "url": "https://www.railway.gov.tw/",
-      "checkedAt": "2026-12-20T01:58:46.662Z",
+      "checkedAt": "2026-12-21T02:17:19.022Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3707,7 +3757,7 @@
     },
     {
       "url": "https://www.hakka.gov.tw/",
-      "checkedAt": "2026-12-20T01:58:48.218Z",
+      "checkedAt": "2026-12-21T02:17:23.370Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "允許",
@@ -3716,7 +3766,7 @@
     },
     {
       "url": "https://www.miaoli.gov.tw/",
-      "checkedAt": "2026-12-20T01:58:47.725Z",
+      "checkedAt": "2026-12-21T02:17:20.629Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "無法取得",
@@ -3729,7 +3779,7 @@
     },
     {
       "url": "https://www.facebook.com/miaolirailwaymuseum/",
-      "checkedAt": "2026-12-20T01:58:47.412Z",
+      "checkedAt": "2026-12-21T02:17:19.834Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
@@ -3738,7 +3788,7 @@
     },
     {
       "url": "https://www.instagram.com/miaoli_railway_museum/",
-      "checkedAt": "2026-12-20T01:58:47.784Z",
+      "checkedAt": "2026-12-21T02:17:19.910Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
