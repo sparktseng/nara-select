@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "run": {
-    "startedAt": "2026-12-30T03:33:38.168Z",
-    "finishedAt": "2026-12-30T03:33:45.201Z",
+    "startedAt": "2026-12-31T03:44:16.612Z",
+    "finishedAt": "2026-12-31T03:44:23.472Z",
     "timezone": "Asia/Taipei",
     "status": "部分失敗",
-    "discovered": 37,
+    "discovered": 92,
     "newCandidates": 0,
     "availableCandidates": 155
   },
@@ -3713,7 +3713,7 @@
   "linkChecks": [
     {
       "url": "https://memory.culture.tw/",
-      "checkedAt": "2026-12-30T03:33:38.957Z",
+      "checkedAt": "2026-12-31T03:44:17.440Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "無法取得",
@@ -3726,7 +3726,7 @@
     },
     {
       "url": "https://www.ncl.edu.tw/",
-      "checkedAt": "2026-12-30T03:33:40.188Z",
+      "checkedAt": "2026-12-31T03:44:18.733Z",
       "ok": false,
       "httpStatus": 403,
       "robotsStatus": "未提供(400)",
@@ -3739,7 +3739,7 @@
     },
     {
       "url": "https://data.gov.tw/",
-      "checkedAt": "2026-12-30T03:33:41.042Z",
+      "checkedAt": "2026-12-31T03:44:19.585Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "允許",
@@ -3748,7 +3748,7 @@
     },
     {
       "url": "https://www.railway.gov.tw/",
-      "checkedAt": "2026-12-30T03:33:40.462Z",
+      "checkedAt": "2026-12-31T03:44:20.139Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "未提供(404)",
@@ -3757,7 +3757,7 @@
     },
     {
       "url": "https://www.hakka.gov.tw/",
-      "checkedAt": "2026-12-30T03:33:41.278Z",
+      "checkedAt": "2026-12-31T03:44:19.091Z",
       "ok": true,
       "httpStatus": 200,
       "robotsStatus": "允許",
@@ -3766,7 +3766,7 @@
     },
     {
       "url": "https://www.miaoli.gov.tw/",
-      "checkedAt": "2026-12-30T03:33:41.754Z",
+      "checkedAt": "2026-12-31T03:44:20.361Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "無法取得",
@@ -3779,7 +3779,7 @@
     },
     {
       "url": "https://www.facebook.com/miaolirailwaymuseum/",
-      "checkedAt": "2026-12-30T03:33:40.690Z",
+      "checkedAt": "2026-12-31T03:44:19.126Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
@@ -3788,7 +3788,7 @@
     },
     {
       "url": "https://www.instagram.com/miaoli_railway_museum/",
-      "checkedAt": "2026-12-30T03:33:41.154Z",
+      "checkedAt": "2026-12-31T03:44:19.234Z",
       "ok": false,
       "httpStatus": 0,
       "robotsStatus": "禁止",
